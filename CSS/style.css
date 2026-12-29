@@ -4,7 +4,7 @@ header.top-banner h1 {font-size: 2.5rem;}
 header.top-banner p {font-size: 1.25rem;}
 nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900;}
 nav.navbar .container {padding-block: 0;}
-ul.nav-list {list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap;}
+ul.nav-list {list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));}
 ul.nav-list > li {position: relative;}
 div.gray {background-color: #ebebeb; border-radius: 20px;}
 div.white {background-color: #FFFFFF;}
