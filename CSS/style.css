@@ -3,4 +3,4 @@ div.white {background-color: #FFFFFF;}
 div.blue {background-color: #4444FF; color: #FFFFFF;}
 div.container {max-width: 1200px; margin-inline: auto; padding: 24px;}
 div.twocolumn {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start;}
-span.center {text-align: center;}
+p.center {text-align: center;}
