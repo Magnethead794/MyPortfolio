@@ -1,5 +1,5 @@
 div.gray {background-color: #C0C0C0;}
 div.white {background-color: #FFFFFF;}
-div.blue {background-color: #4444FF;}
-div.twocolumn {display: grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);}
+div.blue {background-color: #4444FF; color: #FFFFFF;}
+div.twocolumn {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr);}
 span.center {text-align: center;}
