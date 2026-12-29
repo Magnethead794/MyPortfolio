@@ -5,10 +5,10 @@ header.top-banner p {font-size: 3.0rem;}
 nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900; color:#FFFFFF; font-size: 1.25rem;}
 nav.navbar .container {padding-block: 0;}
 ul.nav-list {list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));}
-ul.nav-list > li {position: relative;}
+ul.nav-list > li {position: relative; text-align: center;}
 div.gray {background-color: #ebebeb; border-radius: 20px; margin-inline: clamp(16px, 4vw, 50px);}
 div.white {background-color: #FFFFFF; margin-inline: clamp(16px, 4vw, 50px);}
 div.blue {background-color: #4444FF; color: #FFFFFF; border-radius: 10px; margin-inline: clamp(16px, 4vw, 50px);}
 div.container {max-width: 1200px; margin-inline: auto; padding: 24px;}
-div.twocolumn {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start;}
+div.twocolumn {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start; gap: 0px 20px;}
 p.center {text-align: center;}
