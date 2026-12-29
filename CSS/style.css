@@ -10,10 +10,9 @@ ul.nav-list a {display:block; color:#FFFFFF; text-decoration: underline; font-si
 ul.nav-list > li > a:hover {background-color: #4444FF;}
 ul.nav-list > li:hover > a {background-color: #4444FF;}
 ul.dropdown-menu {display: none; position: absolute; top: 100%; left: 0; width: 100%; list-style: none; margin: 0; padding: 0; background-color: #333333; z-index: 1000;}
-ul.dropdown-menu a {padding: 12px 16px;}
+ul.dropdown-menu a {padding: 2px 2px;}
 ul.dropdown-menu a:hover {background-color: #4444FF;}
-li.dropdown:hover {display: block;}
-li.dropdown:focus-within {display:block;}
+li.dropdown:hover ul.dropdown-menu, li.dropdown:focus-within ul.dropdown-menu {display: block;}
 div.gray {background-color: #ebebeb; border-radius: 20px; margin-inline: clamp(16px, 4vw, 50px);}
 div.white {background-color: #FFFFFF; margin-inline: clamp(16px, 4vw, 50px);}
 div.blue {background-color: #4444FF; color: #FFFFFF; border-radius: 10px; margin-inline: clamp(16px, 4vw, 50px);}
