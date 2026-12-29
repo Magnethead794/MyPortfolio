@@ -1,8 +1,8 @@
 body {margin: 0;}
 header.top-banner {background-image: url(""); background-size: cover; background-position: center; text-align: center; padding-block: 100px;}
 header.top-banner h1 {font-size: 2.5rem;}
-header.top-banner p {font-size: 1.25rem;}
-nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900; color:#FFFFFF;}
+header.top-banner p {font-size: 3.0rem;}
+nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900; color:#FFFFFF; font-size: 1.25rem;}
 nav.navbar .container {padding-block: 0;}
 ul.nav-list {list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));}
 ul.nav-list > li {position: relative;}
