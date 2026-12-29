@@ -6,7 +6,7 @@ nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900; c
 nav.navbar .container {padding-block: 0;}
 ul.nav-list {list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));}
 ul.nav-list > li {position: relative; text-align: center;}
-ul.nav-list a {display:block; color:#FFFFFF; text-decoration: underline; font-size: 1.25rem; padding: 14px 12px; white-space: nowrap;}
+ul.nav-list a {display:block; color:#FFFFFF; text-decoration: underline; font-size: 1.25rem; padding: 2px 2px; white-space: nowrap;}
 ul.nav-list > li > a:hover {background-color: #4444FF;}
 ul.nav-list > li:hover > a {background-color: #4444FF;}
 ul.dropdown-menu {display: none; position: absolute; top: 100%; left: 0; width: 100%; list-style: none; margin: 0; padding: 0; background-color: #333333; z-index: 1000;}
