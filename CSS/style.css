@@ -1,6 +1,6 @@
-div.gray {background-color: #ebebeb;}
+div.gray {background-color: #ebebeb; border-radius: 20px;}
 div.white {background-color: #FFFFFF;}
-div.blue {background-color: #4444FF; color: #FFFFFF;}
+div.blue {background-color: #4444FF; color: #FFFFFF; border-radius: 10px;}
 div.container {max-width: 1200px; margin-inline: auto; padding: 24px;}
 div.twocolumn {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start;}
 p.center {text-align: center;}
