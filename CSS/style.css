@@ -1,11 +1,11 @@
 body {margin: 0;}
-div.top-banner {background-image: url(""); background-size: cover; background-position: center; text-align: center; padding-block: 100px;}
-div.top-banner h1 {font-size: 2.5rem;}
-div.top-banner p {font-size: 1.25rem;}
-.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900;}
-.navbar .container {padding-block: 0;}
-.nav-list {list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap;}
-.nav-list > li {position: relative;}
+header.top-banner {background-image: url(""); background-size: cover; background-position: center; text-align: center; padding-block: 100px;}
+header.top-banner h1 {font-size: 2.5rem;}
+header.top-banner p {font-size: 1.25rem;}
+nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900;}
+nav.navbar .container {padding-block: 0;}
+ul.nav-list {list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap;}
+ul.nav-list > li {position: relative;}
 div.gray {background-color: #ebebeb; border-radius: 20px;}
 div.white {background-color: #FFFFFF;}
 div.blue {background-color: #4444FF; color: #FFFFFF; border-radius: 10px;}
