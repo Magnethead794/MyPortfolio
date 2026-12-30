@@ -1,5 +1,6 @@
 body {margin: 0;}
-header.top-banner {background-image: url(""); background-size: cover; background-position: center; text-align: center; padding-block: 100px;}
+header.home {background-image: url("/MyPortfolio/images/Engine-Teardown-4.jpg"); }
+header.top-banner {color: #FFFFFF; font-weight: bold; background-size: cover; background-position: center; text-align: center; padding-block: 100px;}
 header.top-banner h1 {font-size: 2.5rem;}
 header.top-banner p {font-size: 3.0rem;}
 nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900; color:#FFFFFF; font-size: 1.25rem;}
