@@ -1,7 +1,7 @@
 body {margin: 0;}
 header.home {background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("/MyPortfolio/images/Engine-Teardown-4.jpg"); height: 275px;}
 header.top-banner {color: #FFFFFF; font-weight: bold; background-size: auto; background-repeat: no-repeat; background-position: center; text-align: center; padding-block: 50px;}
-header.top-banner h1 {font-size: 4.0rem; text-shadow: 0 0 5px rgba(0, 0, 0, 0.35);}
+header.top-banner h1 {font-size: 6.0rem; text-shadow: 0 0 5px rgba(0, 0, 0, 0.35);}
 header.top-banner p {font-size: 2.5rem;text-shadow: 0 0 5px rgba(0, 0, 0, 0.35);}
 nav.navbar {background-color: #222222; position: sticky; top: 0; z-index: 900; color:#FFFFFF; font-size: 1.25rem;}
 nav.navbar .container {padding-block: 0;}
