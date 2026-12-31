@@ -19,4 +19,6 @@ div.white {background-color: #FFFFFF; margin-inline: clamp(16px, 4vw, 50px);}
 div.blue {background-color: #4444FF; color: #FFFFFF; border-radius: 10px; margin-inline: clamp(16px, 4vw, 50px);}
 div.container {max-width: 1200px; margin-inline: auto; padding: 24px;}
 div.twocolumn {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start; gap: 0px 20px;}
+div.section {font-weight: bold; text-align: center; font-size: 1.5rem;}
+div.lead {font-weight: bold; font-size: 1.25rem;}
 p.center {text-align: center;}
