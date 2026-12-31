@@ -16,7 +16,7 @@ ul.dropdown-menu a:hover {background-color: #4444FF;}
 li.dropdown:hover ul.dropdown-menu, li.dropdown:focus-within ul.dropdown-menu {display: block;}
 div.gray {background-color: #ebebeb; border-radius: 20px; margin-inline: clamp(16px, 4vw, 50px);}
 div.white {background-color: #FFFFFF; margin-inline: clamp(16px, 4vw, 50px);}
-div.blue {background-color: #4444FF; color: #FFFFFF; border-radius: 10px; margin-inline: clamp(16px, 4vw, 50px);}
+div.blue {background-color: #4444FF; color: #FFFFFF; border-radius: 20px; margin-inline: clamp(16px, 4vw, 50px);}
 div.container {max-width: 1200px; margin-inline: auto; padding: 24px;}
 div.twocolumn {display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start; gap: 0px 20px;}
 div.section {font-weight: bold; text-align: center; font-size: 1.5rem;}
